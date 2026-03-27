@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbi's Bite | Savory & Stylish</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="logo">Abbi's <span>Bite</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#menu">MENU</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#book">BOOK TABLE</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="#" title="Profile"><i class="fa fa-user"></i></a>
+            <a href="#" class="cart-btn" title="Cart">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="badge">0</span>
+            </a>
+            <a href="#" title="Search"><i class="fa fa-search"></i></a>
+            <a href="#menu" class="btn-order">Order Online</a>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Fast Food Restaurant</h1>
+                <p>Abbi's Bite is where bold flavors meet impeccable design. Born from a passion for quality, we deliver an experience that’s fresh, fast, and unforgettable.</p>
+                <a href="#menu" class="btn-main">Order Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="bite.jpg" alt="Abbi's Bite Featured Dish" class="floating">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="section-title">
+            <h2>Our Menu</h2>
+        </div>
+
+        <div class="filter-container">
+            <ul class="filter-list">
+                <li class="active" data-filter="all">All</li>
+                <li data-filter="burger">Burgers</li>
+                <li data-filter="pizza">Pizza</li>
+            </ul>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item burger">
+                <img src="burger.jpg" alt="Signature Burger">
+                <h3>Signature Burger</h3>
+                <p>Triple beef with melted cheese and Abbi's secret sauce.</p>
+                <div class="price-row">
+                    <span>$12.50</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+            <div class="menu-item burger">
+                <img src="burger2.jpg" alt="Double Bacon">
+                <h3>Double Bacon</h3>
+                <p>Crispy bacon, double patties, and smoky BBQ glaze.</p>
+                <div class="price-row">
+                    <span>$15.00</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+            <div class="menu-item burger">
+                <img src="burger3.jpg" alt="Spicy Zinger">
+                <h3>Spicy Zinger</h3>
+                <p>Breaded chicken breast with jalapeños and spicy mayo.</p>
+                <div class="price-row">
+                    <span>$11.00</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+
+            <div class="menu-item pizza">
+                <img src="pizza.jpg" alt="Garden Pizza">
+                <h3>Garden Pizza</h3>
+                <p>Fresh veggies with handmade thin crust and mozzarella.</p>
+                <div class="price-row">
+                    <span>$14.00</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+            <div class="menu-item pizza">
+                <img src="pizza2.jpg" alt="Pepperoni Feast">
+                <h3>Pepperoni Feast</h3>
+                <p>Loaded with spicy pepperoni and extra mozzarella.</p>
+                <div class="price-row">
+                    <span>$16.50</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+            <div class="menu-item pizza">
+                <img src="pizza3.jpg" alt="BBQ Chicken">
+                <h3>BBQ Chicken</h3>
+                <p>Grilled chicken and red onions on a smoky BBQ base.</p>
+                <div class="price-row">
+                    <span>$17.00</span>
+                    <button class="add-to-cart-btn"><i class="fa fa-plus"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-img">
+                <img src="bite.jpg" alt="About Our Kitchen">
+            </div>
+            <div class="about-text">
+                <h2>We Are Abbi's Bite</h2>
+                <p>We believe fast food shouldn't mean compromise. Every ingredient is sourced locally to provide a legendary bite every single time.</p>
+                <a href="#book" class="btn-main">Book Your Table</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="book" class="book-section">
+        <div class="book-container">
+            <div class="book-form">
+                <h2>Book A Table</h2>
+                <form id="reservationForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="number" placeholder="Persons" min="1" max="20" required>
+                        <input type="date" required>
+                    </div>
+                    <button type="submit" class="btn-main">Confirm Booking</button>
+                </form>
+            </div>
+            <div class="map-container">
+                <img src="bite.jpg" alt="Visit Us" class="map-img">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="contact-col">
+                <h3>Contact</h3>
+                <p><i class="fa fa-map-marker"></i> Accra, Ghana</p>
+                <p><i class="fa fa-phone"></i> +233 507676603</p>
+            </div>
+            <div class="footer-logo">
+                <div class="logo">Abbi's <span>Bite</span></div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hours-col">
+                <h3>Hours</h3>
+                <p>Monday - Sunday</p>
+                <p>10:00 AM - 10:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abbi's Bite Kitchen. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
